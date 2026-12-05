@@ -1,4 +1,4 @@
-# Using-AI-better---Repository-List
+# Using AI better - Repository List
 A list of repositories that help developers develop better without being a bottleneck in the age of AI.
 
 1. why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
